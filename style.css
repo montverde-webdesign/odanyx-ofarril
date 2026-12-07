@@ -118,16 +118,20 @@ main {
   padding: 0;
 }
 
-.work-links a {
-  display: inline-block;
-  border: 2px solid #2b2d42;
-  font-weight: bold;
-  padding: 8px 18px;
-  border-radius: 999px;
-  text-decoration: none;
-}
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+  }
 
-footer {
-  text-align: center;
-  padding: 24px;
+  .work-links {
+    flex-direction: column;
+  }
+
+  .hero {
+    padding: 32px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
 }
